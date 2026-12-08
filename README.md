@@ -8,7 +8,7 @@
 
 Nhỏ gọn (khoảng 1 MB) · Không cần cài thêm thư viện · Không quảng cáo · Miễn phí
 
-[![Tải bản mới nhất](https://img.shields.io/github/v/release/Aiden-Phan/AidenCapture-Releases?label=T%E1%BA%A3i%20v%E1%BB%81&style=for-the-badge&color=2563eb)](../../releases/latest)
+![Phiên bản](https://img.shields.io/github/v/release/Aiden-Phan/AidenCapture-Releases?label=Phi%C3%AAn%20b%E1%BA%A3n&style=for-the-badge&color=2563eb)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-0078d4?style=for-the-badge)
 ![Lượt tải](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FAiden-Phan%2FAidenCapture-Releases%2Fbadges%2Fdownloads.json&style=for-the-badge&cacheSeconds=3600)
 

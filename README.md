@@ -12,8 +12,8 @@ Nhỏ gọn (khoảng 1 MB) · Không cần cài thêm thư viện · Không qu�
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-0078d4?style=for-the-badge)
 ![Lượt tải](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FAiden-Phan%2FAidenCapture-Releases%2Fbadges%2Fdownloads.json&style=for-the-badge&cacheSeconds=3600)
 
-[![Tải bộ cài](https://img.shields.io/badge/%E2%AC%87%20T%E1%BA%A3i%20b%E1%BB%99%20c%C3%A0i-Setup.exe-2563eb?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Aiden-Phan/AidenCapture-Releases/releases/latest/download/AidenCapture_Setup.exe)
-[![Tải bản portable](https://img.shields.io/badge/%E2%AC%87%20B%E1%BA%A3n%20portable-Portable.exe-0f766e?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Aiden-Phan/AidenCapture-Releases/releases/latest/download/AidenCapture_Portable.exe)
+<a href="https://github.com/Aiden-Phan/AidenCapture-Releases/releases/latest/download/AidenCapture_Setup.exe"><img src="assets/download-setup.svg" height="80" alt="Tải bộ cài (AidenCapture_Setup.exe)"></a>
+<a href="https://github.com/Aiden-Phan/AidenCapture-Releases/releases/latest/download/AidenCapture_Portable.exe"><img src="assets/download-portable.svg" height="80" alt="Tải bản portable (AidenCapture_Portable.exe)"></a>
 
 </div>
 

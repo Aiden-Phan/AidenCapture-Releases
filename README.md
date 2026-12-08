@@ -36,6 +36,12 @@ Nhỏ gọn (khoảng 1 MB) · Không cần cài thêm thư viện · Không qu�
 - **Copy Text:** nhận dạng chữ trong ảnh và chép ra để dán.
 - **Pin:** ghim ảnh nổi trên mọi cửa sổ để đối chiếu.
 
+### Ghi chú trên bản vẽ kỹ thuật
+
+Chụp một phần bản vẽ rồi đánh dấu ngay: bút dạ quang tô ký hiệu thép, elip và mũi tên chỉ mối nối, khung bao mặt cắt, số bước 1, 2, 3 theo thứ tự kiểm tra. Khung tên và thông tin dự án được làm mờ trước khi gửi đi.
+
+![Ghi chú trên bản vẽ kỹ thuật](images/drawing.png)
+
 ## Chọn màu chính xác
 
 Cửa sổ chọn màu có **bảng 255 màu đánh số** quen thuộc với dân kỹ thuật và tab **True Color** (HSL/RGB, mã Hex). Gõ số màu hoặc `R,G,B` là có ngay. Ứng dụng nhớ các màu dùng gần đây.

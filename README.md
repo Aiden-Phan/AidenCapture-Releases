@@ -38,9 +38,9 @@ Nhỏ gọn (khoảng 1 MB) · Không cần cài thêm thư viện · Không qu�
 
 ### Ghi chú trên bản vẽ kỹ thuật
 
-Chụp một phần bản vẽ rồi đánh dấu ngay: bút dạ quang tô ký hiệu thép, elip và mũi tên chỉ mối nối, khung bao mặt cắt, số bước 1, 2, 3 theo thứ tự kiểm tra. Khung tên và thông tin dự án được làm mờ trước khi gửi đi.
+Chụp một phần bản vẽ rồi đánh dấu ngay: bút dạ quang tô ký hiệu thép, elip và mũi tên chỉ mối nối, khung bao mặt cắt, số bước 1, 2, 3, 4 theo thứ tự kiểm tra. Khung tên và thông tin dự án được làm mờ trước khi gửi đi.
 
-![Ghi chú trên bản vẽ kỹ thuật](images/drawing.png)
+![Ghi chú trên bản vẽ kỹ thuật](images/drawing-notes.png)
 
 ## Chọn màu chính xác
 

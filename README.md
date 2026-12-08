@@ -10,7 +10,7 @@ Nhỏ gọn (khoảng 1 MB) · Không cần cài thêm thư viện · Không qu�
 
 [![Tải bản mới nhất](https://img.shields.io/github/v/release/Aiden-Phan/AidenCapture-Releases?label=T%E1%BA%A3i%20v%E1%BB%81&style=for-the-badge&color=2563eb)](../../releases/latest)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-0078d4?style=for-the-badge)
-![Tải xuống](https://img.shields.io/github/downloads/Aiden-Phan/AidenCapture-Releases/total?label=L%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&style=for-the-badge&color=16a34a)
+![Lượt tải](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FAiden-Phan%2FAidenCapture-Releases%2Fbadges%2Fdownloads.json&style=for-the-badge&cacheSeconds=3600)
 
 </div>
 

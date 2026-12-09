@@ -84,26 +84,24 @@ Nút đồng hồ trên thanh công cụ nổi mở cửa sổ **Capture History
 
 ## Chọn màu chính xác
 
-Cửa sổ chọn màu có **bảng 255 màu đánh số** quen thuộc với dân kỹ thuật và tab **True Color** (HSL/RGB, mã Hex). Gõ số màu hoặc `R,G,B` là có ngay; ứng dụng nhớ các màu dùng gần đây.
+Cửa sổ chọn màu có hai tab: **Index Color** với bảng 255 màu đánh số quen thuộc với dân kỹ thuật, và **True Color** chọn theo HSL/RGB hoặc mã Hex. Gõ số màu hoặc `R,G,B` là có ngay; ứng dụng nhớ các màu dùng gần đây.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center"><img src="images/color-picker.png" width="820" alt="Chọn màu: Index Color và True Color"></p>
 
-<img src="images/color-picker.png" width="400" alt="Chọn màu">
+## Kiểu chữ tùy chỉnh
 
-</td>
-<td width="50%" valign="top">
+<img src="images/text-style.png" align="right" width="340" alt="Kiểu chữ">
 
-### Kiểu chữ tùy chỉnh
+Chữ chú thích rõ ràng trên mọi nền ảnh, với xem trước trực tiếp trên nền sáng và tối.
 
-Chọn phông, cỡ chữ, màu, viền quanh chữ, hộp nền và đổ bóng, có xem trước trên nền sáng và tối.
+- **Phông và cỡ chữ**, in đậm, in nghiêng
+- **Màu chữ** lấy từ bảng màu đánh số hoặc True Color
+- **Viền quanh chữ** để chữ nổi trên nền rối
+- **Hộp nền** với độ đục tùy chọn
+- **Đổ bóng** tạo chiều sâu
+- **Lưu thành kiểu** để dùng lại cho lần sau
 
-<img src="images/text-style.png" width="360" alt="Kiểu chữ">
-
-</td>
-</tr>
-</table>
+<br clear="right">
 
 ## Luôn sẵn sàng ở khay hệ thống
 

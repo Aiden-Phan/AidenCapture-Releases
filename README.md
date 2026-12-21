@@ -24,7 +24,7 @@ Khoảng 1 MB · Không cần cài thêm thư viện · Không quảng cáo · M
 | | |
 |---|---|
 | 📸 **Chụp đủ kiểu** | Vùng, cửa sổ, cả màn hình, đường tự do, cuộn trang, kích thước cố định, hẹn giờ. |
-| ✏️ **Chú thích chuyên nghiệp** | Quick Editor mở ngay sau khi chụp: hình, mũi tên, số bước, chữ, làm mờ, cắt, xoay. |
+| ✏️ **Chú thích chuyên nghiệp** | Quick Editor mở ngay sau khi chụp: hình, mũi tên, callout, số bước, biểu tượng, kính lúp, chữ, làm mờ, cắt, xoay, watermark. |
 | 🎬 **Quay video MP4 và GIF** | Âm thanh hệ thống, chọn micro, webcam, vẽ trực tiếp và phóng to theo chuột khi đang quay. |
 | 🕘 **Lịch sử chụp** | Xem lại ảnh và video vừa làm để mở, chép hoặc xoá chỉ với một cú bấm. |
 | 🎯 **Công cụ đi kèm** | Chọn màu trên màn hình, thước đo, ghim ảnh nổi, nhận dạng chữ trong ảnh. |
@@ -50,15 +50,26 @@ Một phím bấm là chụp, không cần mở ứng dụng trước.
 
 | Nhóm | Công cụ |
 |---|---|
-| **Hình và đường** | Box, Ellipse, Line, Polyline, khoanh mây (Cloud); tô nền mờ hoặc đặc, chọn độ trong suốt; viền trắng/đen nổi trên mọi nền |
+| **Hình và đường** | Box, Callout (khung chú thích có đuôi), Ellipse, Line, Polyline, khoanh mây (Cloud); tô nền mờ hoặc đặc, chọn độ trong suốt; viền trắng/đen nổi trên mọi nền |
 | **Mũi tên và nét vẽ** | Mũi tên thẳng, chấm, mờ dần, gấp khúc; bút, bút dạ quang, cọ |
-| **Hướng dẫn từng bước** | Số bước tự tăng 1, 2, 3…; Focus làm tối mọi thứ trừ vùng cần chú ý; chèn con trỏ chuột có hiệu ứng nhấp |
-| **Chữ** | Phông, cỡ, màu, viền chữ, hộp nền, đổ bóng; lưu thành kiểu dùng lại |
+| **Hướng dẫn từng bước** | Số bước tự tăng 1, 2, 3…; Stamp với 12 biểu tượng (dấu tích, dấu X, cảnh báo, ngôi sao, ghim…); kính lúp Zoom phóng to một chi tiết ngay bên cạnh; Focus làm tối mọi thứ trừ vùng cần chú ý; chèn con trỏ chuột có hiệu ứng nhấp |
+| **Chữ** | Sửa như hộp văn bản (chọn, copy, dán); phông, cỡ, màu, viền chữ, hộp nền, đổ bóng; lưu thành kiểu dùng lại |
 | **Che thông tin** | Làm mờ (Blur) hoặc khảm điểm (Mosaic) email, số điện thoại, mật khẩu |
-| **Sửa ảnh** | Cắt, đổi kích thước, xoay/lật, cắt bớt khúc giữa, mép xé giấy, mép mờ dần, khung viền, đổ bóng |
+| **Sắp xếp** | Chọn nhiều bằng Ctrl+bấm hoặc quét khung; căn thẳng hàng, giãn đều, tự hít vào mép và tâm ảnh; xoay từng hình; nhóm, khoá, đưa lên trên/xuống dưới; nhích bằng phím mũi tên |
+| **Sửa ảnh** | Cắt, đổi kích thước, xoay/lật, cắt bớt khúc giữa, mép xé giấy, mép mờ dần, khung viền, đổ bóng; ghép nhiều ảnh bằng cách dán |
+| **Watermark** | Chữ hoặc logo của bạn tự thêm vào ảnh khi Copy hoặc lưu: chọn vị trí, cỡ và độ mờ |
 | **Tiện ích** | Hút màu ngay trong ảnh, nhận dạng chữ (Copy Text), ghim ảnh nổi (Pin) |
 
-Kiểu nhanh (Quick Styles) có sẵn các mẫu màu và độ dày cho từng công cụ. Giữ **Shift** để kẻ thẳng theo góc 45° và giữ đúng tỉ lệ khi kéo giãn.
+Kiểu nhanh (Quick Styles) có sẵn các mẫu màu và độ dày cho từng công cụ. Giữ **Shift** để kẻ thẳng theo góc 45° và giữ đúng tỉ lệ khi kéo giãn. Vẽ xong vẫn giữ công cụ, hình vừa vẽ được chọn sẵn để chỉnh ngay; chuột phải để kết thúc lệnh.
+
+| Phím trong Quick Editor | Việc |
+|---|---|
+| `Ctrl + bấm` / quét khung / `Ctrl + A` | Chọn nhiều đối tượng |
+| `Ctrl + C` / `Ctrl + V` / `Ctrl + D` | Copy, dán, nhân bản; giữ `Ctrl` rồi kéo để kéo ra bản sao |
+| Phím mũi tên (`Shift`: 10 điểm ảnh) | Nhích đối tượng đang chọn |
+| `Ctrl + ]` / `Ctrl + [` (thêm `Shift`: lên trên cùng / xuống dưới cùng) | Đưa lên trên / xuống dưới |
+| `Ctrl + G` / `Ctrl + Shift + G` | Nhóm / bỏ nhóm |
+| `Ctrl + L` / `Ctrl + Shift + L` | Khoá / mở khoá tất cả |
 
 ### Ví dụ: ghi chú trên bản vẽ kỹ thuật
 

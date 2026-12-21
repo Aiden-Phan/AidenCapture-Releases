@@ -71,6 +71,18 @@ Kiểu nhanh (Quick Styles) có sẵn các mẫu màu và độ dày cho từng 
 | `Ctrl + G` / `Ctrl + Shift + G` | Nhóm / bỏ nhóm |
 | `Ctrl + L` / `Ctrl + Shift + L` | Khoá / mở khoá tất cả |
 
+### Chọn nhiều đối tượng và sắp xếp
+
+Giữ **Ctrl** rồi bấm, hoặc kéo một khung quanh các đối tượng, để chọn cùng lúc. Mục **ALIGN** căn thẳng hàng và giãn đều; mục **ARRANGE** đưa lên trên hoặc xuống dưới, nhóm, khoá và xoay 90°. Núm tròn phía trên hình cho phép xoay tự do.
+
+![Chọn nhiều đối tượng và sắp xếp](images/editor-arrange.png)
+
+### Watermark
+
+Vào **Effects → Watermark…** để đặt chữ hoặc logo của bạn. Từ đó, mọi ảnh bạn **Copy** hoặc **Save** đều tự có watermark ở góc đã chọn, còn ảnh đang sửa vẫn giữ nguyên.
+
+![Ảnh có watermark](images/watermark.png)
+
 ### Ví dụ: ghi chú trên bản vẽ kỹ thuật
 
 Chụp một phần bản vẽ rồi đánh dấu ngay: bút dạ quang tô ký hiệu thép, elip và mũi tên chỉ mối nối, khung bao mặt cắt, số bước 1, 2, 3, 4 theo thứ tự kiểm tra. Khung tên và thông tin dự án được làm mờ trước khi gửi đi.
